@@ -16,8 +16,8 @@ function TitleScreen({ onStartGame }) {
     setView('creation');
   };
 
-  const handleCharacterCreated = (player) => {
-    onStartGame(player);
+  const handleCharacterCreated = (name, classId) => {
+    onStartGame(name, classId);
   };
 
   const handleCancel = () => {

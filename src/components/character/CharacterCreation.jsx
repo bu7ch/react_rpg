@@ -40,28 +40,8 @@ function CharacterCreation({ onCreate, onCancel }) {
   };
 
   const handleCreate = () => {
-    const classData = CLASSES.find(c => c.id === selectedClass);
-    const stats = calculateStats(classData.baseStats);
-
-    const player = {
-      id: Date.now().toString(),
-      name,
-      class: selectedClass,
-      className: classData.name,
-      emoji: classData.emoji,
-      level: 1,
-      xp: 0,
-      gold: 50,
-      stats: {
-        ...classData.baseStats,
-        ...stats
-      },
-      equipment: {},
-      inventory: [],
-      createdAt: new Date().toISOString()
-    };
-
-    onCreate(player);
+    if (!selectedClass) return;
+    onCreate(name, selectedClass);
   };
 
   const renderStep = () => {
