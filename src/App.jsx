@@ -20,7 +20,6 @@ function App() {
       ) : (
         <div className="p-8 text-center">
           <h1 className="font-rpg text-3xl text-yellow-400 mb-4">
-            Phase 2 à venir...
           </h1>
           <p className="text-slate-400 mb-4">
             Bienvenue, <span className="text-white font-bold">{player?.name}</span> !
